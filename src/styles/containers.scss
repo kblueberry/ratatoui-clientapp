@@ -1,7 +1,14 @@
 @use "vars";
 
 .flex-container {
-  display: flex;;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.flex_col_container {
+  display: flex;
+  flex-direction: column;
   justify-content: space-between;
   align-items: center;
 }

@@ -1,12 +1,16 @@
 import { Grid } from "@mui/material";
 import WeekDay from "./WeekDay";
+import MealType from "./MealType";
 
 export default function WeekCalendar() {
-  return <Grid container>
-    {Array.from(Array(21)).map((_, index) => (
-        <Grid xs={4} key={index}>
-          <WeekDay></WeekDay>
-        </Grid>
-    ))}
-  </Grid>
+  return <div className="w-50 p-4">
+    <MealType></MealType>
+    <Grid container>
+      {Array.from(Array(21)).map((_, index) => (
+          <Grid xs={4} key={index}>
+            <WeekDay></WeekDay>
+          </Grid>
+      ))}
+    </Grid>
+  </div>
 }
