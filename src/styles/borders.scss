@@ -1,0 +1,6 @@
+@use "vars";
+
+.border_calendar_cell {
+  border-radius: 10px;
+  border: vars.$main_border_style;
+}

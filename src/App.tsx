@@ -1,6 +1,11 @@
+import WeekCalendar from "./ui-library/WeekCalendar";
+
 function App() {
   return (
-    <>Hello Ratatoui</>
+    <>
+      Hello Ratatoui
+      <WeekCalendar/>
+    </>
   )
 }
 
