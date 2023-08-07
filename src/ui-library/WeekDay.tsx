@@ -4,8 +4,8 @@ import "../styles/containers.scss";
 import "../styles/borders.scss";
 
 export default function WeekDay() {
-  return <div className="px-4 py-2 border_calendar_cell flex-container">
-    <IconButton aria-label="delete" size="large" sx={{ width: "100%" }}>
+  return <div className="border_calendar_cell flex-container">
+    <IconButton aria-label="delete" size="large" className="mx-auto">
       <AddIcon color="success" />
     </IconButton>
   </div>
