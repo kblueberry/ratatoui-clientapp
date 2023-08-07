@@ -5,15 +5,16 @@ import styled from "styled-components";
 import WeekDayLabel from "./WeekDayLabel";
 import { useState } from "react";
 
-const WeekdayStyled = styled(WeekDay)`
+export const NonBorderedCell = styled(WeekDay)`
   border: none;
+  justify-content: center;
 `;
 
 export default function WeekCalendar() {
   const [days] = useState(["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]);
 
   return (
-    <div className="p-4 mx-auto d-flex justify-content-start align-items-end">
+    <div className="p-4 mx-auto">
       <div>
         <MealType></MealType>
         <Grid container>
@@ -22,9 +23,9 @@ export default function WeekCalendar() {
               const dayNameToRender = days.shift() || "";
               return (
                 <Grid item xs={2} key={index}>
-                  <WeekdayStyled>
+                  <NonBorderedCell>
                     <WeekDayLabel name={dayNameToRender} />
-                  </WeekdayStyled>
+                  </NonBorderedCell>
                 </Grid>
               );
             }
