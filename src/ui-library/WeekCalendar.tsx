@@ -3,39 +3,39 @@ import WeekDay, { WeekDayAddButton } from "./WeekDay";
 import MealType from "./MealType";
 import styled from "styled-components";
 import WeekDayLabel from "./WeekDayLabel";
+import { useState } from "react";
 
 const WeekdayStyled = styled(WeekDay)`
   border: none;
-  margin: 0.2em 0;
 `;
 
-const WeekDays = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
-
 export default function WeekCalendar() {
+  const [days] = useState(["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]);
+
   return (
     <div className="p-4 mx-auto d-flex justify-content-start align-items-end">
       <div>
-        <Grid columns={3}>
-          {WeekDays.map((day, index) => (
-            <Grid item xs={2} key={index}>
-              <WeekdayStyled>
-                <WeekDayLabel name={day} />
-              </WeekdayStyled>
-            </Grid>
-          ))}
-        </Grid>
-      </div>
-
-      <div>
         <MealType></MealType>
         <Grid container>
-          {Array.from(Array(21)).map((_, index) => (
-            <Grid item xs={4} key={index}>
-              <WeekDay>
-                <WeekDayAddButton />
-              </WeekDay>
-            </Grid>
-          ))}
+          {Array.from(Array(28)).map((_, index) => {
+            if (index === 0 || index % 4 === 0) {
+              const dayNameToRender = days.shift() || "";
+              return (
+                <Grid item xs={2} key={index}>
+                  <WeekdayStyled>
+                    <WeekDayLabel name={dayNameToRender} />
+                  </WeekdayStyled>
+                </Grid>
+              );
+            }
+            return (
+              <Grid item xs={3} key={index}>
+                <WeekDay>
+                  <WeekDayAddButton />
+                </WeekDay>
+              </Grid>
+            );
+          })}
         </Grid>
       </div>
     </div>
