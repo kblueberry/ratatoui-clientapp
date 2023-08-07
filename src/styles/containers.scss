@@ -13,3 +13,13 @@
   align-items: center;
 }
 
+.flex_row_end_positioned {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.days_absolute_positioned {
+  top: 50px;
+}
+
