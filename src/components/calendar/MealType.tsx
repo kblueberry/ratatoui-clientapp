@@ -1,6 +1,6 @@
 import { Grid, Icon } from "@mui/material";
-import "../styles/containers.scss";
-import { NonBorderedCell } from "./WeekCalendar";
+import "../../styles/containers.scss";
+import { NonBorderedCell } from "./MealCalendar";
 import EggIcon from "@mui/icons-material/Egg";
 import LunchDiningIcon from "@mui/icons-material/LunchDining";
 import SetMealIcon from "@mui/icons-material/SetMeal";

@@ -1,12 +1,12 @@
-import WeekCalendar from "./ui-library/WeekCalendar";
+import MealCalendar from "./components/calendar/MealCalendar";
 
 function App() {
   return (
     <>
       Hello Ratatoui
-      <WeekCalendar/>
+      <MealCalendar />
     </>
-  )
+  );
 }
 
-export default App
+export default App;

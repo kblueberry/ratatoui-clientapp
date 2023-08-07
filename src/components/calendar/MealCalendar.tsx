@@ -1,16 +1,16 @@
 import { Grid } from "@mui/material";
-import WeekDay, { WeekDayAddButton } from "./WeekDay";
+import CalendarCell, { WeekDayAddButton } from "./CalendarCell";
 import MealType from "./MealType";
 import styled from "styled-components";
 import WeekDayLabel from "./WeekDayLabel";
 import { useState } from "react";
 
-export const NonBorderedCell = styled(WeekDay)`
+export const NonBorderedCell = styled(CalendarCell)`
   border: none;
   justify-content: center;
 `;
 
-export default function WeekCalendar() {
+export default function MealCalendar() {
   const [days] = useState(["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]);
 
   return (
@@ -31,9 +31,9 @@ export default function WeekCalendar() {
             }
             return (
               <Grid item xs={3} key={index}>
-                <WeekDay>
+                <CalendarCell>
                   <WeekDayAddButton />
-                </WeekDay>
+                </CalendarCell>
               </Grid>
             );
           })}
