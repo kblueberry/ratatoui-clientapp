@@ -6,7 +6,10 @@ import tseslint from 'typescript-eslint'
 import { defineConfig, globalIgnores } from 'eslint/config'
 
 export default defineConfig([
-  globalIgnores(['dist']),
+  // OpenChamber workflow scripts use top-level `return`/`await` because they are
+  // executed as wrapped async function bodies by the OpenChamber runtime, not as
+  // standard ES modules. ESLint cannot parse them as modules, so exclude them.
+  globalIgnores(['dist', '.openchamber']),
   {
     files: ['**/*.{ts,tsx}'],
     extends: [
