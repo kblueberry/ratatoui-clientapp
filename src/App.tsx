@@ -1,12 +1,5 @@
-import MealCalendar from "./components/calendar/MealCalendar";
-
 function App() {
-  return (
-    <>
-      Hello Ratatoui
-      <MealCalendar />
-    </>
-  );
+  return <></>
 }
 
 export default App;
